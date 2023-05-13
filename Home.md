@@ -1,1 +1,1 @@
-Welcome to the performance-matters-optimized-website wiki!
+Deze leertaak hoort bij sprint 10 "Performance Matters". Dit is een leertaak die je in een team uitvoert voor een opdrachtgever.
