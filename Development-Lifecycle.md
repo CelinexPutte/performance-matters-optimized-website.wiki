@@ -12,7 +12,7 @@ Daarna hebben we samen deze afspraken gemaakt:
 - Begin ma, wo, vr to-do bespreken
 - Als je iets nieuws probeert, maak je een branch
 
-We hebben een projectboard gemaakt met alles wat we moeten doen. We hebben er issues van gemaakt en labels toegevoegd. Dit hebben we gedaan door middel van de MoSCoW methode. Ook hebben we onze namen aan de issues toegevoegd en stand ups geplanned. We hebben gekeken naar welke user story's er zijn en welke bij dit project horen. Daar kwamen nog wat issues uit die we aan het projectboard hebben toegevoegd. 
+We hebben een [projectboard](https://github.com/users/CathelijneVisser/projects/2/views/1) gemaakt met alles wat we moeten doen. We hebben er issues van gemaakt en labels toegevoegd. Dit hebben we gedaan door middel van de MoSCoW methode. Ook hebben we onze namen aan de issues toegevoegd en stand ups geplanned. We hebben gekeken naar welke user story's er zijn en welke bij dit project horen. Daar kwamen nog wat issues uit die we aan het projectboard hebben toegevoegd. 
 
 # Ontwerpen
 We hebben verschillende schetsen in de ontwerpfase gemaakt.
