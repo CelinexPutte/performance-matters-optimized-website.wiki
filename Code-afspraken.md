@@ -1,5 +1,5 @@
 # Taal in code
-* We gebruiken overal Engels
+* We gebruiken overal Engels (behalve voor eventuele uitleg in comments)
 
 # Afbeeldingen 
 * Afbeeldingen hebben een alt text (`alt=""`)
